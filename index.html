@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!--
+  Landing Page Premium - Agencia de Páginas Web (conversión)
+  - Efectos ligeros (CSS + SVG)
+  - Botones WhatsApp listos (wa.me con mensaje)
+  - Lista para exportar a GitHub Pages
+-->
+
+<div class="page">
+  <!-- Background decor -->
+  <div class="bg" aria-hidden="true">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="grid"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Ir al inicio">
+        <span class="brand__mark">▲</span>
+        <span class="brand__name">NovaWeb</span>
+        <span class="brand__tag">Studio</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="#beneficios">Beneficios</a>
+        <a class="nav__link" href="#prueba">Prueba social</a>
+        <a class="nav__link" href="#proceso">Proceso</a>
+        <a class="nav__link" href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header__cta">
+        <a class="btn btn--ghost" href="#pricing">Planes</a>
+        <a class="btn btn--whatsapp" data-wa href="#">WhatsApp</a>
+        <a class="btn btn--primary" href="#contacto">Cotizar ahora</a>
+      </div>
+
+      <button class="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobileNav" hidden>
+      <div class="container mobileNav__inner">
+        <a class="mobileNav__link" href="#beneficios">Beneficios</a>
+        <a class="mobileNav__link" href="#prueba">Prueba social</a>
+        <a class="mobileNav__link" href="#proceso">Proceso</a>
+        <a class="mobileNav__link" href="#pricing">Planes</a>
+        <a class="mobileNav__link" href="#faq">FAQ</a>
+        <a class="btn btn--primary mobileNav__btn" href="#contacto">Cotizar ahora</a>
+        <a class="btn btn--whatsapp mobileNav__btn" data-wa href="#">Hablar por WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <!-- Decoración flotante (íconos tech) -->
+      <div class="floaters" aria-hidden="true">
+        <!-- Icono: ventana web -->
+        <div class="floater floater--1">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 6.5C4 5.12 5.12 4 6.5 4h11C18.88 4 20 5.12 20 6.5v11c0 1.38-1.12 2.5-2.5 2.5h-11C5.12 20 4 18.88 4 17.5v-11Z" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M4 8h16" stroke="currentColor" stroke-width="1.6"/>
+            <circle cx="6.5" cy="6" r="0.7" fill="currentColor"/>
+            <circle cx="9" cy="6" r="0.7" fill="currentColor"/>
+            <circle cx="11.5" cy="6" r="0.7" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <!-- Icono: cursor -->
+        <div class="floater floater--2">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 4l8.8 15 1.9-6.2 6.3-1.8L5 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <!-- Icono: código -->
+        <div class="floater floater--3">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M9 18 3 12l6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13.5 4.5 10.5 19.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <!-- Icono: cohete -->
+        <div class="floater floater--4">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M14 3c3.5.4 6.6 3.5 7 7-2.3 2.7-5.4 4.4-9 5l-3-3c.6-3.6 2.3-6.7 5-9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9 12l-4 4c-.5.5-.7 1.3-.4 2l.3.9.9.3c.7.3 1.5.1 2-.4l4-4" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="pill">
+            <span class="dot"></span> Webs que convierten • Diseño + Copy + Velocidad
+          </p>
+
+          <h1 class="hero__title">
+            Construimos tu <span class="gradient">página web premium</span>
+            para vender más — en semanas, no meses.
+          </h1>
+
+          <p class="hero__subtitle">
+            Landing pages y sitios empresariales optimizados para conversión:
+            estructura persuasiva, carga rápida, SEO base, y llamadas a la acción estratégicas.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contacto">Quiero una cotización</a>
+            <a class="btn btn--whatsapp" data-wa href="#">Hablar por WhatsApp</a>
+            <a class="btn btn--secondary" href="#prueba">Ver resultados</a>
+          </div>
+
+          <div class="hero__trust">
+            <div class="trustItem">
+              <strong>+120</strong><span>proyectos</span>
+            </div>
+            <div class="trustItem">
+              <strong>4.9/5</strong><span>valoración</span>
+            </div>
+            <div class="trustItem">
+              <strong>+35%</strong><span>↑ leads promedio</span>
+            </div>
+          </div>
+
+          <p class="micro">
+            <span class="shield">✔</span> Garantía: revisiones incluidas + entrega lista para publicar.
+          </p>
+        </div>
+
+        <div class="hero__card reveal">
+          <div class="card">
+            <div class="card__top">
+              <div class="chip">Auditoría Express</div>
+              <div class="status">
+                <span class="pulse"></span> Slots: 3 esta semana
+              </div>
+            </div>
+
+            <div class="card__body">
+              <h3>Recibe un plan de mejora en 10 minutos</h3>
+              <p>Deja tu email y te enviamos una mini auditoría con 3 acciones para aumentar conversiones.</p>
+
+<form 
+  class="form" 
+  id="leadForm"
+  action="https://formspree.io/f/mgolqrap"
+  method="POST"
+>
+  <label class="srOnly" for="email">Email</label>
+
+  <input 
+    id="email" 
+    name="email"
+    type="email" 
+    placeholder="tuemail@dominio.com"
+    required 
+  />
+
+  <button class="btn btn--primary" type="submit">
+    Enviar
+  </button>
+</form>
+
+<p class="tiny">
+  Sin spam. Puedes darte de baja cuando quieras.
+</p>
+              <div class="metrics">
+                <div class="metric">
+                  <span class="metric__label">Velocidad</span>
+                  <span class="metric__value">90+</span>
+                </div>
+                <div class="metric">
+                  <span class="metric__label">SEO base</span>
+                  <span class="metric__value">✓</span>
+                </div>
+                <div class="metric">
+                  <span class="metric__label">Conversión</span>
+                  <span class="metric__value">↑</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card__bottom">
+              <span class="badge">Responsive</span>
+              <span class="badge">Accesible</span>
+              <span class="badge">Lista para GitHub Pages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container logos reveal" aria-label="Empresas que confían">
+        <span class="logos__label">Usado por equipos que valoran performance:</span>
+        <div class="logos__row">
+          <span class="logo">FINTECH</span>
+          <span class="logo">SAAS</span>
+          <span class="logo">E-COM</span>
+          <span class="logo">EDTECH</span>
+          <span class="logo">CONSULT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="beneficios" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Una web bonita no basta. Necesitas una web que convierta.</h2>
+          <p>Diseño moderno + mensaje persuasivo + estructura de conversión + rendimiento.</p>
+        </div>
+
+        <div class="cards">
+          <article class="feature reveal">
+            <div class="icon" aria-hidden="true">⚡</div>
+            <h3>Carga rápida</h3>
+            <p>Optimización técnica para mejorar experiencia y reducir rebote.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="icon" aria-hidden="true">🎯</div>
+            <h3>Copy enfocado en ventas</h3>
+            <p>Propuesta clara, objeciones resueltas y CTAs estratégicas.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="icon" aria-hidden="true">📈</div>
+            <h3>Diseño para conversión</h3>
+            <p>Jerarquía visual, secciones persuasivas y flujo guiado.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="icon" aria-hidden="true">🔍</div>
+            <h3>SEO base listo</h3>
+            <p>Estructura semántica y fundamentos para posicionar desde el día 1.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="icon" aria-hidden="true">🧩</div>
+            <h3>Integraciones</h3>
+            <p>Formularios, WhatsApp, Pixel/Analytics y automatización.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="icon" aria-hidden="true">🛡️</div>
+            <h3>Confiable y escalable</h3>
+            <p>Código limpio, modular y fácil de mantener (GitHub Pages friendly).</p>
+          </article>
+        </div>
+
+        <div class="ctaBar reveal">
+          <div>
+            <h3>¿Quieres que tu web genere clientes desde el primer día?</h3>
+            <p>Te proponemos la mejor estructura según tu oferta y público.</p>
+          </div>
+          <a class="btn btn--primary" href="#contacto">Agendar llamada</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social proof -->
+    <section id="prueba" class="section section--alt">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Resultados que se pueden medir</h2>
+          <p>Prueba social real: testimonios, métricas y casos típicos.</p>
+        </div>
+
+        <div class="testimonials">
+          <figure class="testimonial reveal">
+            <blockquote>
+              “Pasamos de tener visitas sin contactos a recibir leads diarios.
+              El copy y la estructura de la landing hicieron la diferencia.”
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">LM</span>
+              <div>
+                <strong>Laura M.</strong>
+                <span>Servicios profesionales</span>
+              </div>
+              <span class="stars" aria-label="5 estrellas">★★★★★</span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial reveal">
+            <blockquote>
+              “La web carga rapidísimo, se ve premium y ahora la gente entiende
+              qué ofrecemos en segundos. Subió la conversión.”
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">DR</span>
+              <div>
+                <strong>Diego R.</strong>
+                <span>Startup SaaS</span>
+              </div>
+              <span class="stars" aria-label="5 estrellas">★★★★★</span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial reveal">
+            <blockquote>
+              “Nos dejaron todo listo para publicar, con SEO base y formularios.
+              Excelente comunicación y entrega.”
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">AP</span>
+              <div>
+                <strong>Ana P.</strong>
+                <span>E-commerce</span>
+              </div>
+              <span class="stars" aria-label="5 estrellas">★★★★★</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <strong>+35%</strong><span>más leads promedio</span>
+          </div>
+          <div class="stat">
+            <strong>2–4 sem</strong><span>tiempo de entrega</span>
+          </div>
+          <div class="stat">
+            <strong>90+</strong><span>score performance</span>
+          </div>
+          <div class="stat">
+            <strong>24h</strong><span>respuesta promedio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="proceso" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Un proceso simple, sin fricción</h2>
+          <p>Nos enfocamos en claridad, rapidez y resultados.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <div>
+              <h3>Diagnóstico</h3>
+              <p>Entendemos tu oferta, público y objetivo (leads / ventas / agenda).</p>
+            </div>
+          </li>
+
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <div>
+              <h3>Estrategia + Copy</h3>
+              <p>Definimos mensaje, estructura persuasiva, objeciones y CTAs.</p>
+            </div>
+          </li>
+
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <div>
+              <h3>Diseño + Desarrollo</h3>
+              <p>UI moderna, responsive, performance, SEO base e integraciones.</p>
+            </div>
+          </li>
+
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <div>
+              <h3>Lanzamiento</h3>
+              <p>Publicación (GitHub Pages o tu hosting), y checklist final.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="split reveal">
+          <div class="split__box">
+            <h3>Incluido en cada entrega</h3>
+            <ul class="checklist">
+              <li>Diseño premium responsive</li>
+              <li>Copy orientado a conversión</li>
+              <li>Formulario + integración a email/CRM (básica)</li>
+              <li>SEO base + performance</li>
+              <li>2 rondas de revisiones</li>
+            </ul>
+          </div>
+
+          <div class="split__box split__box--highlight">
+            <h3>Bonus para acelerar resultados</h3>
+            <ul class="checklist">
+              <li>Plantilla de anuncios + mensaje</li>
+              <li>Sección de prueba social lista</li>
+              <li>Guía de métricas (qué medir y cómo)</li>
+              <li>Microcopy para CTAs</li>
+            </ul>
+            <a class="btn btn--primary" href="#contacto">Quiero este paquete</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section--alt">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Planes claros, valor real</h2>
+          <p>Elige según tu objetivo. Si no estás seguro, te guiamos.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="priceCard reveal">
+            <h3>Básico</h3>
+            <p class="priceCard__desc">Landing de 1 página para validar y captar leads.</p>
+            <p class="price">
+              <span class="price__from">Desde</span>
+              <span class="price__value">$50</span>
+            </p>
+            <ul class="priceList">
+              <li>1 Landing (hasta 6 secciones)</li>
+              <li>Copy base + estructura</li>
+              <li>Formulario + WhatsApp</li>
+              <li>SEO base</li>
+            </ul>
+            <a class="btn btn--secondary" href="#contacto">Cotizar básico</a>
+          </article>
+
+          <article class="priceCard priceCard--featured reveal" aria-label="Plan recomendado">
+            <div class="ribbon">Recomendado</div>
+            <h3>Crecimiento</h3>
+            <p class="priceCard__desc">Para convertir con prueba social y optimización.</p>
+            <p class="price">
+              <span class="price__from">Desde</span>
+              <span class="price__value">$100</span>
+            </p>
+            <ul class="priceList">
+              <li>Landing premium + secciones persuasivas</li>
+              <li>Copy optimizado + objeciones</li>
+              <li>Integración Pixel/Analytics</li>
+              <li>Performance + mejores prácticas</li>
+            </ul>
+            <a class="btn btn--primary" href="#contacto">Cotizar Crecimiento</a>
+          </article>
+
+          <article class="priceCard reveal">
+            <h3>Escala</h3>
+            <p class="priceCard__desc">Sitio completo para marcas que escalan.</p>
+            <p class="price">
+              <span class="price__from">Desde</span>
+              <span class="price__value">$210</span>
+            </p>
+            <ul class="priceList">
+              <li>Multi-página (hasta 6 páginas)</li>
+              <li>SEO base + blog preparado</li>
+              <li>Automatizaciones (básicas)</li>
+              <li>Soporte post-lanzamiento</li>
+            </ul>
+            <a class="btn btn--secondary" href="#contacto">Cotizar Escala</a>
+          </article>
+        </div>
+
+        <p class="fineprint reveal">
+          *Precios referenciales. Ajustamos según alcance, idiomas, branding e integraciones.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Preguntas frecuentes</h2>
+          <p>Resolvemos dudas típicas antes de empezar.</p>
+        </div>
+
+        <div class="faq reveal" role="region" aria-label="Preguntas frecuentes">
+          <details class="faqItem">
+            <summary>¿Cuánto tardan en entregar?</summary>
+            <div class="faqItem__content">
+              Normalmente entre <strong>2 y 4 semanas</strong> según el alcance y rapidez en feedback.
+            </div>
+          </details>
+
+          <details class="faqItem">
+            <summary>¿Incluyen dominio y hosting?</summary>
+            <div class="faqItem__content">
+              Podemos asesorarte o gestionarlo. También podemos publicarlo en <strong>GitHub Pages</strong>
+              (ideal para landings rápidas) o en tu proveedor preferido.
+            </div>
+          </details>
+
+          <details class="faqItem">
+            <summary>¿La web queda lista para captar leads?</summary>
+            <div class="faqItem__content">
+              Sí. Incluimos formularios, CTA a WhatsApp y, en planes Growth/Scale, integración con analítica
+              (Pixel/Analytics) para medir conversiones.
+            </div>
+          </details>
+
+          <details class="faqItem">
+            <summary>¿Puedo editar el contenido después?</summary>
+            <div class="faqItem__content">
+              Claro. Entregamos estructura clara y te indicamos cómo cambiar textos e imágenes. Si quieres,
+              podemos migrar a un CMS luego.
+            </div>
+          </details>
+
+          <details class="faqItem">
+            <summary>¿Trabajan con copy/branding?</summary>
+            <div class="faqItem__content">
+              Sí. Ajustamos propuesta de valor, mensajes y jerarquía visual. Si ya tienes branding, lo aplicamos;
+              si no, te proponemos una línea moderna y consistente.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__copy">
+            <h2>Haz que tu web trabaje para ti</h2>
+            <p>
+              Cuéntanos qué vendes y cuál es tu objetivo (leads, ventas, agenda). Te respondemos con una propuesta
+              y un plan claro.
+            </p>
+
+            <ul class="contactList">
+              <li><span>✅</span> Respuesta en 24h</li>
+              <li><span>✅</span> Estructura persuasiva</li>
+              <li><span>✅</span> Diseño premium + performance</li>
+            </ul>
+          </div>
+
+          <form class="contact__form" id="quoteForm"
+action="https://formspree.io/f/mgolqrap"
+method="POST">
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+            </div>
+            <div class="field">
+              <label for="business">Negocio</label>
+              <input id="business" name="business" type="text" placeholder="Tu negocio / marca" required />
+            </div>
+            <div class="field">
+              <label for="goal">Objetivo</label>
+              <select id="goal" name="goal" required>
+                <option value="" selected disabled>Selecciona uno</option>
+                <option>Captar leads</option>
+                <option>Vender un producto/servicio</option>
+                <option>Agendar llamadas</option>
+                <option>Posicionamiento de marca</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Detalles</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos tu oferta y si ya tienes dominio/branding..."></textarea>
+            </div>
+
+            <button class="btn btn--primary btn--lg" type="submit">Enviar y recibir propuesta</button>
+            <p class="tiny">Al enviar aceptas ser contactado. No compartimos tu información.</p>
+
+            <div class="success" id="successMsg" hidden>
+              ✅ ¡Listo! Recibimos tu solicitud. Te contactamos pronto.
+            </div>
+
+            <div style="margin-top:12px;">
+              <a class="btn btn--whatsapp btn--lg" data-wa href="#">O escríbeme por WhatsApp</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <div class="brand brand--footer">
+            <span class="brand__mark">▲</span>
+            <span class="brand__name">NovaWeb</span>
+            <span class="brand__tag">Studio</span>
+          </div>
+          <p class="tiny">
+            © <span id="year"></span> NovaWeb Studio. Hecho para convertir.
+          </p>
+        </div>
+
+        <div class="footer__links">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#pricing">Planes</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+
+        <a class="btn btn--ghost" href="#top">Volver arriba ↑</a>
+      </div>
+    </footer>
+
+    <!-- Toast (feedback rápido) -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Botón flotante WhatsApp -->
+    <a class="wa-float" data-wa href="#" aria-label="Abrir WhatsApp">
+      <span class="wa-float__icon" aria-hidden="true">✆</span>
+      <span class="wa-float__text">WhatsApp</span>
+    </a>
+  </main>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
